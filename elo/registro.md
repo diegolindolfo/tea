@@ -55,3 +55,9 @@ O que te fez pensar nisso agora? É algo que você está com vontade de experime
 
 eu gosto de cagar
 
+**Elo** _(17/12/2026, 16:47:25)_
+
+[NEUTRO] É algo fisiológico bem comum: a região pélvica é cheia de terminações nervosas e a evacuação traz uma sensação real de alívio e liberação de pressão.
+
+Você está associando essa sensação física ao desejo que comentou antes, ou foi só uma observação sobre como seu corpo reage?
+
