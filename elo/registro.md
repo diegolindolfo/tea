@@ -8,6 +8,15 @@ lua
 **O que te trouxe até aqui hoje?**
 s
 
+**Você já fez acompanhamento terapêutico antes?**
+Não
+
+**Nas últimas duas semanas, você teve pensamentos de se machucar ou de que não valeria a pena continuar?**
+Não
+
+**Como você descreveria seu humor geral nos últimos dias?**
+Bem
+
 ---
 
 ## Conversa
@@ -19,4 +28,16 @@ s
 **Você** _(17/12/2026, 16:43:37)_
 
 [anamnese: motivo] s
+
+**Você** _(17/12/2026, 16:43:40)_
+
+[anamnese: terapia_previa] Não
+
+**Você** _(17/12/2026, 16:43:43)_
+
+[anamnese: seguranca] Não
+
+**Você** _(17/12/2026, 16:43:46)_
+
+[anamnese: humor] Bem
 
