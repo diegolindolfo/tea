@@ -61,3 +61,7 @@ eu gosto de cagar
 
 Você está associando essa sensação física ao desejo que comentou antes, ou foi só uma observação sobre como seu corpo reage?
 
+**Você** _(17/12/2026, 16:48:25)_
+
+sim, as duas coisas estão associadas
+
