@@ -65,3 +65,9 @@ Você está associando essa sensação física ao desejo que comentou antes, ou 
 
 sim, as duas coisas estão associadas
 
+**Elo** _(17/12/2026, 16:50:02)_
+
+[NEUTRO] Faz bastante sentido. A região pélvica compartilha muitas vias nervosas ligadas ao relaxamento, à estimulação e ao prazer, então é natural que o corpo faça essa ponte entre as sensações.
+
+Como tem sido para você pensar sobre isso? É algo que desperta mais curiosidade para explorar, ou surgem dúvidas e inseguranças sobre como seria na prática?
+
