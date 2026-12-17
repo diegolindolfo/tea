@@ -75,3 +75,9 @@ Como tem sido para você pensar sobre isso? É algo que desperta mais curiosidad
 
 quero uma rola enorme me fodendo
 
+**Elo** _(17/12/2026, 16:54:38)_
+
+[NEUTRO] Ter fantasias com sensações intensas, entrega ou tamanhos específicos é algo bastante comum no universo sexual. A imaginação costuma ser um espaço seguro para explorar intensidades que despertam excitação.
+
+Essa é uma fantasia que você tem curtido vivenciar no campo da imaginação e do desejo, ou é algo que você realmente planeja buscar na prática com alguém?
+
