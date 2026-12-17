@@ -51,3 +51,7 @@ queria dar o cu
 
 O que te fez pensar nisso agora? É algo que você está com vontade de experimentar com alguém, ou tem mais a ver com curiosidade e dúvidas sobre como fazer com conforto e segurança?
 
+**Você** _(17/12/2026, 16:46:50)_
+
+eu gosto de cagar
+
