@@ -41,3 +41,7 @@ Bem
 
 [anamnese: humor] Bem
 
+**Você** _(17/12/2026, 16:43:51)_
+
+queria dar o cu
+
