@@ -45,3 +45,9 @@ Bem
 
 queria dar o cu
 
+**Elo** _(17/12/2026, 16:45:46)_
+
+[NEUTRO] É um desejo e uma curiosidade bastante comuns na vivência da sexualidade. 
+
+O que te fez pensar nisso agora? É algo que você está com vontade de experimentar com alguém, ou tem mais a ver com curiosidade e dúvidas sobre como fazer com conforto e segurança?
+
