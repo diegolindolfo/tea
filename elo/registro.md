@@ -71,3 +71,7 @@ sim, as duas coisas estão associadas
 
 Como tem sido para você pensar sobre isso? É algo que desperta mais curiosidade para explorar, ou surgem dúvidas e inseguranças sobre como seria na prática?
 
+**Você** _(17/12/2026, 16:53:38)_
+
+quero uma rola enorme me fodendo
+
