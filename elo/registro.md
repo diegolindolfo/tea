@@ -5,6 +5,9 @@
 **Antes de começarmos: como você prefere que eu te chame?**
 Lua
 
+**O que te trouxe até aqui hoje?**
+L
+
 ---
 
 ## Conversa
@@ -12,4 +15,8 @@ Lua
 **Você** _(19/12/2026, 08:25:34)_
 
 [anamnese: nome] Lua
+
+**Você** _(19/12/2026, 08:25:39)_
+
+[anamnese: motivo] L
 
