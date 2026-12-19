@@ -8,6 +8,9 @@ Lua
 **O que te trouxe até aqui hoje?**
 L
 
+**Você já fez acompanhamento terapêutico antes?**
+Não
+
 ---
 
 ## Conversa
@@ -19,4 +22,8 @@ L
 **Você** _(19/12/2026, 08:25:39)_
 
 [anamnese: motivo] L
+
+**Você** _(19/12/2026, 08:25:40)_
+
+[anamnese: terapia_previa] Não
 
