@@ -14,6 +14,9 @@ Não
 **Nas últimas duas semanas, você teve pensamentos de se machucar ou de que não valeria a pena continuar?**
 Não
 
+**Como você descreveria seu humor geral nos últimos dias?**
+Neutro
+
 ---
 
 ## Conversa
@@ -33,4 +36,8 @@ Não
 **Você** _(19/12/2026, 08:25:42)_
 
 [anamnese: seguranca] Não
+
+**Você** _(19/12/2026, 08:25:43)_
+
+[anamnese: humor] Neutro
 
