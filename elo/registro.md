@@ -11,6 +11,9 @@ L
 **Você já fez acompanhamento terapêutico antes?**
 Não
 
+**Nas últimas duas semanas, você teve pensamentos de se machucar ou de que não valeria a pena continuar?**
+Não
+
 ---
 
 ## Conversa
@@ -26,4 +29,8 @@ Não
 **Você** _(19/12/2026, 08:25:40)_
 
 [anamnese: terapia_previa] Não
+
+**Você** _(19/12/2026, 08:25:42)_
+
+[anamnese: seguranca] Não
 
