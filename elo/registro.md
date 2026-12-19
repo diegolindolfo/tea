@@ -41,3 +41,7 @@ Neutro
 
 [anamnese: humor] Neutro
 
+**Você** _(19/12/2026, 08:25:46)_
+
+Oi
+
